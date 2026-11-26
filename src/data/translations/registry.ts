@@ -21,6 +21,13 @@ export const translationRegistry: Record<TranslationLocale, Partial<Record<numbe
       approvedAt: '2026-11-16T00:58:27Z',
       sha256: '001bebc876ea972dd9d972bc9fc44c81cc65b27b578674c960e1ead584f1d088',
     },
+    31: {
+      status: 'approved',
+      complete: true,
+      approvedBy: 'Julia Assunção (@itsxulia)',
+      approvedAt: '2026-11-26T03:00:08Z',
+      sha256: '478c25c98ed9178f1def75ed70aa7ebaf96a2fd95bce77e4a0a4b29588f5d0ea',
+    },
   },
   'es-419': {
     30: {
@@ -29,6 +36,13 @@ export const translationRegistry: Record<TranslationLocale, Partial<Record<numbe
       approvedBy: 'Julia Assunção (@itsxulia)',
       approvedAt: '2026-11-16T00:58:27Z',
       sha256: '36600936c8894833c3b7f06a331cf01e27f04f080eb3381e8ecc695912aa76af',
+    },
+    31: {
+      status: 'approved',
+      complete: true,
+      approvedBy: 'Julia Assunção (@itsxulia)',
+      approvedAt: '2026-11-26T03:00:08Z',
+      sha256: '331c8633b1a91244351c1f039e0031c7a94a57bfbf379f6c9905e4b377715631',
     },
   },
 };
