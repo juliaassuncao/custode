@@ -56,8 +56,12 @@ function ActionBar({ excerpt, chapter, actionsRef, openCard }: {
         '--viewport-left': left + 'px', '--viewport-width': width + 'px',
         '--viewport-bottom': top + height + 'px' } as React.CSSProperties}>
       <div className={styles.row}>
-        <a href={payload.intent} target="_blank" rel="noopener noreferrer"><ExternalLink aria-hidden size={16} />{t('Compartilhar no X')}</a>
-        <button type="button" onClick={copy}><Copy aria-hidden size={16} />{t('Copiar trecho')}</button>
+        <a href={payload.intent} target="_blank" rel="noopener noreferrer" aria-label={t('Compartilhar no X')}>
+          <ExternalLink aria-hidden size={16} /><span className={styles.fullLabel}>{t('Compartilhar no X')}</span><span className={styles.shortLabel}>{t('Postar no X')}</span>
+        </a>
+        <button type="button" onClick={copy} aria-label={t('Copiar trecho')}>
+          <Copy aria-hidden size={16} /><span className={styles.fullLabel}>{t('Copiar trecho')}</span><span className={styles.shortLabel}>{t('Copiar')}</span>
+        </button>
         <button type="button" aria-haspopup="dialog" onClick={event => {
           event.currentTarget.focus({ preventScroll: true });
           openCard();

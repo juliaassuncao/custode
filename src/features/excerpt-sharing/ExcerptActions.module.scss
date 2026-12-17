@@ -77,12 +77,30 @@
   }
 }
 
+.shortLabel { display: none; }
+
 @media (max-width: 640px), (pointer: coarse) {
   .bar {
+    width: min(410px, calc(var(--viewport-width) - 16px));
     left: calc(var(--viewport-left) + var(--viewport-width) / 2) !important;
     top: calc(var(--viewport-bottom) - max(8px, env(safe-area-inset-bottom))) !important;
     transform: translate(-50%, -100%);
     max-width: min(calc(var(--viewport-width) - 16px), calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right) - 16px)) !important;
   }
+  .row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    a, button {
+      flex-direction: column;
+      min-height: 56px;
+      padding: 5px 2px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    button::before { height: 28px; }
+  }
+  .fullLabel { display: none; }
+  .shortLabel { display: inline; }
   :global(.reader):has(.bar) :global(.reader-back-to-top) { visibility: hidden; }
 }

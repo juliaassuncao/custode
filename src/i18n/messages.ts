@@ -2,6 +2,8 @@ import type { ReaderLocale, TranslationLocale } from './locales';
 
 // Somente interface: nunca passar narrativa, notas da autora ou comentários a esta função.
 const messages: Record<string, Record<TranslationLocale, string>> = {
+  'Postar no X': { 'en-US': 'Post on X', 'es-419': 'Publicar en X' },
+  'Copiar': { 'en-US': 'Copy', 'es-419': 'Copiar' },
   'Compartilhar imagem': { 'en-US': 'Share image', 'es-419': 'Compartir imagen' },
   'Baixar imagem': { 'en-US': 'Download image', 'es-419': 'Descargar imagen' },
   'Para postar no X, baixe a imagem e anexe-a no compositor.': {
