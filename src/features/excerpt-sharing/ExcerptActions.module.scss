@@ -1,0 +1,88 @@
+.bar {
+  color-scheme: dark;
+  --color-surface: #253029;
+  --color-text: #e6e9e3;
+  --color-link: #aec6a7;
+  --color-border: #455448;
+  --color-muted: #afb8ae;
+  --color-intro-background: #253029;
+
+  :global(:root[data-theme='dark']) & {
+    color-scheme: light;
+    --color-surface: #fffdf8;
+    --color-text: #292a27;
+    --color-link: #425a44;
+    --color-border: #dcded5;
+    --color-muted: #666b63;
+    --color-intro-background: #f0f3eb;
+  }
+
+  position: fixed;
+  z-index: 12;
+  width: max-content;
+  overflow: auto;
+  box-sizing: border-box;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 4px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 4px 16px #0002;
+  font: 14px/1.4 Arial, Helvetica, sans-serif;
+
+  small, label, [role='status']:not(:empty) {
+    display: block;
+    padding: 4px 8px;
+  }
+  small { contain: inline-size; }
+  label, [role='status']:not(:empty) { max-width: 32ch; }
+  textarea { display: block; width: 100%; min-height: 5em; font: inherit; }
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  button {
+    position: relative;
+    &::before {
+      content: '';
+      position: absolute;
+      inset-inline-start: 0;
+      top: 50%;
+      width: 1px;
+      height: 14px;
+      transform: translateY(-50%);
+      background: var(--color-muted);
+      pointer-events: none;
+    }
+  }
+  a, button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 4px 10px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--color-link);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    &:hover:not(:disabled), &:focus-visible { background: var(--color-intro-background); }
+    &:focus-visible { outline: 2px solid var(--color-link); outline-offset: -2px; }
+    &:disabled { color: var(--color-muted); cursor: default; }
+  }
+}
+
+@media (max-width: 640px), (pointer: coarse) {
+  .bar {
+    left: calc(var(--viewport-left) + var(--viewport-width) / 2) !important;
+    top: calc(var(--viewport-bottom) - max(8px, env(safe-area-inset-bottom))) !important;
+    transform: translate(-50%, -100%);
+    max-width: min(calc(var(--viewport-width) - 16px), calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right) - 16px)) !important;
+  }
+  :global(.reader):has(.bar) :global(.reader-back-to-top) { visibility: hidden; }
+}

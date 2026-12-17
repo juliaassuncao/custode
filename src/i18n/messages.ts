@@ -2,6 +2,55 @@ import type { ReaderLocale, TranslationLocale } from './locales';
 
 // Somente interface: nunca passar narrativa, notas da autora ou comentários a esta função.
 const messages: Record<string, Record<TranslationLocale, string>> = {
+  'Compartilhar imagem': { 'en-US': 'Share image', 'es-419': 'Compartir imagen' },
+  'Baixar imagem': { 'en-US': 'Download image', 'es-419': 'Descargar imagen' },
+  'Para postar no X, baixe a imagem e anexe-a no compositor.': {
+    'en-US': 'To post on X, download the image and attach it in the composer.',
+    'es-419': 'Para publicar en X, descarga la imagen y adjúntala en el editor.',
+  },
+  'Não foi possível compartilhar a imagem. Você ainda pode baixá-la.': {
+    'en-US': 'Could not share the image. You can still download it.',
+    'es-419': 'No se pudo compartir la imagen. Aún puedes descargarla.',
+  },
+  'Criar imagem': { 'en-US': 'Create image', 'es-419': 'Crear imagen' },
+  'Estilo visual': { 'en-US': 'Visual style', 'es-419': 'Estilo visual' },
+  'Editorial': { 'en-US': 'Editorial', 'es-419': 'Editorial' },
+  'English Ivy': { 'en-US': 'English Ivy', 'es-419': 'English Ivy' },
+  'Alfaiataria': { 'en-US': 'Tailoring', 'es-419': 'Sastrería' },
+  'Minimalista': { 'en-US': 'Minimalist', 'es-419': 'Minimalista' },
+  'Formato': { 'en-US': 'Format', 'es-419': 'Formato' },
+  'Adaptável': { 'en-US': 'Adaptive', 'es-419': 'Adaptable' },
+  'Quadrado (1:1)': { 'en-US': 'Square (1:1)', 'es-419': 'Cuadrado (1:1)' },
+  'Retrato (4:5)': { 'en-US': 'Portrait (4:5)', 'es-419': 'Vertical (4:5)' },
+  'Contém spoiler': { 'en-US': 'Contains spoilers', 'es-419': 'Contiene spoilers' },
+  'Baixar PNG': { 'en-US': 'Download PNG', 'es-419': 'Descargar PNG' },
+  'Gerando imagem…': { 'en-US': 'Generating image…', 'es-419': 'Generando imagen…' },
+  'Para trechos longos, recomendamos criar uma imagem.': { 'en-US': 'For longer excerpts, we recommend creating an image.', 'es-419': 'Para fragmentos largos, recomendamos crear una imagen.' },
+  'O trecho excede o tamanho seguro da imagem. Selecione um trecho menor.': { 'en-US': 'This excerpt exceeds the safe image size. Select a shorter excerpt.', 'es-419': 'El fragmento supera el tamaño seguro de la imagen. Selecciona uno más corto.' },
+  'O texto não cabe neste formato. Experimente o formato adaptável.': { 'en-US': 'The text does not fit this format. Try the adaptive format.', 'es-419': 'El texto no cabe en este formato. Prueba el formato adaptable.' },
+  'Este navegador não consegue dividir uma palavra longa com segurança.': { 'en-US': 'This browser cannot safely wrap a long word.', 'es-419': 'Este navegador no puede dividir una palabra larga de forma segura.' },
+  'Não foi possível gerar a imagem. Tente novamente.': { 'en-US': 'Could not generate the image. Try again.', 'es-419': 'No se pudo generar la imagen. Inténtalo de nuevo.' },
+  'Fechar': { 'en-US': 'Close', 'es-419': 'Cerrar' },
+  'Ações do trecho': { 'en-US': 'Excerpt actions', 'es-419': 'Acciones del fragmento' },
+  'Compartilhar no X': { 'en-US': 'Share on X', 'es-419': 'Compartir en X' },
+  'Copiar trecho': { 'en-US': 'Copy excerpt', 'es-419': 'Copiar fragmento' },
+  'Trecho copiado com créditos.': { 'en-US': 'Excerpt copied with credits.', 'es-419': 'Fragmento copiado con créditos.' },
+  'Não foi possível copiar. Selecione o texto abaixo e copie manualmente.': {
+    'en-US': 'Could not copy. Select the text below and copy it manually.',
+    'es-419': 'No se pudo copiar. Selecciona el texto de abajo y cópialo manualmente.',
+  },
+  'O trecho com créditos pode passar de 280 caracteres.': {
+    'en-US': 'With credits, this excerpt may exceed 280 characters.',
+    'es-419': 'Con los créditos, el fragmento puede superar los 280 caracteres.',
+  },
+  'Se o texto não abrir completo, copie o trecho e cole no compositor.': {
+    'en-US': 'If the full text does not appear, copy the excerpt and paste it into the composer.',
+    'es-419': 'Si no aparece el texto completo, copia el fragmento y pégalo en el editor.',
+  },
+  'Abrir compositor do X': {
+    'en-US': 'Open X composer',
+    'es-419': 'Abrir el editor de X',
+  },
   "Prévia local de traduções · Rascunhos não publicados.": {
     "en-US": "Local translation preview · Unpublished drafts.",
     "es-419": "Vista previa local de traducciones · Borradores sin publicar."

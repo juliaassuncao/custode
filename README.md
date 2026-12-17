@@ -42,6 +42,12 @@ npm run build
 npm run preview
 ```
 
+## Compartilhar trechos
+
+Selecione um trecho narrativo de um capítulo para copiá-lo com créditos, abrir o compositor do X ou criar um card personalizado em PNG. O aviso de 280 caracteres não impede o envio do trecho integral ao compositor; o X decide se a conta pode publicá-lo.
+
+Os cards são gerados no navegador. Quando o navegador aceita compartilhar arquivos PNG em um contexto seguro (HTTPS), o modal oferece **Compartilhar imagem**. Os destinos dependem do dispositivo. Se essa opção não estiver disponível, baixe o PNG e anexe-o manualmente ao post.
+
 ## Deploy na Vercel
 
 1. Importe este projeto para um repositório Git acessível à Vercel.

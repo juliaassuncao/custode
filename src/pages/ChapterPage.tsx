@@ -5,6 +5,7 @@ import { ChapterNavigation } from '../components/reader/ChapterNavigation';
 import { ReadingControls } from '../components/reader/ReadingControls';
 import { ChapterDownloads } from '../components/reader/ChapterDownloads';
 import { BackToTop } from '../components/reader/BackToTop';
+import { ExcerptActions } from '../features/excerpt-sharing/ExcerptActions';
 import { useReadingPreferences } from '../hooks/useReadingPreferences';
 import { useReadingProgress } from '../hooks/useReadingProgress';
 import { chapter28Metadata, listedChapters } from '../data/chapter28/metadata';
@@ -123,9 +124,10 @@ export function ChapterPage() {
                   if (isSceneSeparator(block)) return <SceneSeparator key={index} />;
                   return block.type === 'separator'
                     ? <div className="chapter-content__separator" key={index} aria-hidden="true" dangerouslySetInnerHTML={{ __html: block.html ?? '✦' }} />
-                    : <p key={index} dangerouslySetInnerHTML={{ __html: block.html ?? '' }} />;
+                    : <p key={index} data-excerpt-paragraph={block.type === 'paragraph' && !previewDrafts ? '' : undefined} dangerouslySetInnerHTML={{ __html: block.html ?? '' }} />;
                 })}
               </article>
+              {!previewDrafts && <ExcerptActions key={requestKey} articleRef={contentRef} chapter={chapter.number} />}
               <AuthorNotes title={t('Notas finais da autora')} paragraphs={chapter.endNotes} />
             </>
           ) : <p className="reader__status" role="alert">{t('Não foi possível carregar este capítulo.')}</p>
